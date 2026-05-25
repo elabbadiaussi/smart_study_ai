@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "6805068583",
+    "firebase_url": "https://smart-study-ai-fd9da-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "smart-study-ai-fd9da",
+    "storage_bucket": "smart-study-ai-fd9da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:6805068583:android:c9c7ea2cb16608fe6fa702",
+        "android_client_info": {
+          "package_name": "com.example.smart_study_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "6805068583-a7sus45shbanup0n62flpg76rfm0duhr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_study_ai",
+            "certificate_hash": "d670655abd94bad4bd117daf3c7d87a9a78a8c93"
+          }
+        },
+        {
+          "client_id": "6805068583-r13rpnuijf01areik8vp7qu7kv5jqiso.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfMXkW-W4Cebnydtm3V854KnBeoSZqjsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "6805068583-r13rpnuijf01areik8vp7qu7kv5jqiso.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "6805068583-1322je2op29qlqhfbia4v52qo8ckgop6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.smartStudyAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
